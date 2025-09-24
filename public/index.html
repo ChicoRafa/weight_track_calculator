@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Poppins:wght@200;300;400&display=swap" rel="stylesheet"><title>Kcal Calculator</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Ideal Weight Calculator</title>
+</head>
+<body>
+    <main>
+        <header>
+            <div id="profileImg"><img src="./img/robot02.png" alt="" height="75"></div>
+        </header>
+        <form class="form">
+            <div class="item_form">
+                <label for="gender">gender</label>
+                <select name="gender" id="gender">
+                    <option value="1" selected>Woman</option>
+                    <option value="2">Man</option>
+                </select>
+            </div>
+            <div class="item_form">
+                <label for="age">age</label>
+                <input type="text" id="age">
+            </div>
+            <div class="item_form">
+                <label for="height">height</label>
+                <div class="item_form_med">
+                    <input type="text" id="height" class="inputConMed">
+                    <input type="text" id="heightUnit" class="inputMed" value="cm" disabled> 
+                </div>
+            </div>
+            <div class="item_form">
+                <label for="weight">weight</label>
+                <div class="item_form_med">
+                    <input type="text" id="weight" class="inputConMed">
+                    <input type="text" id="weightUnit" class="inputMed" value="Kg" disabled> 
+                </div>
+            </div>
+            <div class="item_form">
+                <label for="activity">activity</label>
+                <select name="activity" id="activity">
+                    <option value="1" selected>High</option>
+                    <option value="2">Moderate</option>
+                    <option value="3">Low</option>
+                </select>
+            </div>
+            <div class="item_form">
+                <label for="button"></label>
+                <button id="calculateButton">calculate</button>
+            </div>
+        </form>
+        <form class="form" id="result">
+            <div class="item_form">
+                <label for="bmr">BMR (Basal Metabolic Rate)</label>
+                <input type="text" id="bmr" disabled>
+            </div>
+            <div class="item_form">
+                <label for="tdee">TDEE (Total Daily Energy)</label>
+                <input type="text" id="tdee" disabled>
+            </div>
+            <div class="item_form">
+                <label for="calMin">Optimal Kcal min</label>
+                <input type="text" id="calMin" disabled>
+            </div>
+            <div class="item_form">
+                <label for="calMax">Optimal Kcal max</label>
+                <input type="text" id="calMax" disabled>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
